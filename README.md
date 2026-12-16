@@ -51,11 +51,11 @@ The base design was built for the **VLSI design course's** GCN lab (behavioral R
 ├── README.md
 ├── hdl/
 │   ├── Transformation_Block_v0_Parallel.sv        v0  96 parallel multipliers (baseline)
-│   ├── (v1, not in the public version)            v1  fold 8, runtime-indexed operand MUX
+│   ├── Transformation_Block_v1_FoldMux.sv         v1  fold 8, runtime-indexed operand MUX [not public]
 │   ├── Transformation_Block_v2_FoldSR.sv          v2  fold 8, shift registers + weight backup
-│   ├── (v3, not in the public version)            v3  fold 8, circular weight shift register
+│   ├── Transformation_Block_v3_FoldCircSR.sv      v3  fold 8, circular weight shift register [not public]
 │   ├── Transformation_Block_v4_Fold32_8.sv        v4  fold 32, 2-stage pipe (32→8 | 8→1+acc)
-│   ├── (v5, not in the public version)            v5  fold 32, 2-stage pipe (32→4 | 4→1+acc)
+│   ├── Transformation_Block_v5_Fold32_4.sv        v5  fold 32, 2-stage pipe (32→4 | 4→1+acc) [not public]
 │   └── Transformation_Block_v6_Fold32_Overlap.sv  v6  fold 32, overlapped dot products
 ├── hvl/
 │   └── tb_transformation.sv                       self-checking testbench, stimulus generated in the TB
