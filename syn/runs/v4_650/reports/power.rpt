@@ -1,0 +1,64 @@
+Information: Propagating switching activity (medium effort zero delay simulation). (PWR-6)
+Warning: Design has unannotated primary inputs. (PWR-414)
+Warning: Design has unannotated sequential cell outputs. (PWR-415)
+ 
+****************************************
+Report : power
+        -analysis_effort medium
+Design : Transformation_Block_v4_Fold32_8
+Version: V-2023.12-SP5-1
+Date   : Sun Dec 13 05:51:35 2026
+****************************************
+
+
+Library(s) Used:
+
+    asap7sc7p5t_22b_AO_RVT_TT_170906 (File: /usr/local2/ASAP7/afs/asu.edu/class/e/e/e/eee525b/asap7libs/asap7libs_24/db/asap7sc7p5t_22b_AO_RVT_TT_170906.db)
+    asap7sc7p5t_22b_SIMPLE_RVT_TT_170906 (File: /usr/local2/ASAP7/afs/asu.edu/class/e/e/e/eee525b/asap7libs/asap7libs_24/db/asap7sc7p5t_22b_SIMPLE_RVT_TT_170906.db)
+    asap7sc7p5t_22b_INVBUF_RVT_TT_170906 (File: /usr/local2/ASAP7/afs/asu.edu/class/e/e/e/eee525b/asap7libs/asap7libs_24/db/asap7sc7p5t_22b_INVBUF_RVT_TT_170906.db)
+    asap7sc7p5t_22b_OA_RVT_TT_170906 (File: /usr/local2/ASAP7/afs/asu.edu/class/e/e/e/eee525b/asap7libs/asap7libs_24/db/asap7sc7p5t_22b_OA_RVT_TT_170906.db)
+    asap7sc7p5t_22b_SEQ_RVT_TT_170906 (File: /usr/local2/ASAP7/afs/asu.edu/class/e/e/e/eee525b/asap7libs/asap7libs_24/db/asap7sc7p5t_22b_SEQ_RVT_TT_170906.db)
+
+
+Operating Conditions: PVT_0P7V_25C   Library: asap7sc7p5t_22b_AO_RVT_TT_170906
+Wire Load Model Mode: segmented
+
+Design        Wire Load Model            Library
+------------------------------------------------
+
+
+Global Operating Voltage = 0.7  
+Power-specific unit information :
+    Voltage Units = 1V
+    Capacitance Units = 1.000000ff
+    Time Units = 1ps
+    Dynamic Power Units = 1mW    (derived from V,C,T units)
+    Leakage Power Units = 1pW
+
+
+Attributes
+----------
+i - Including register clock pin internal power
+
+
+  Cell Internal Power  =   2.0000 mW   (90%)
+  Net Switching Power  = 215.2437 uW   (10%)
+                         ---------
+Total Dynamic Power    =   2.2153 mW  (100%)
+
+Cell Leakage Power     = 800.2179 nW
+
+
+                 Internal         Switching           Leakage            Total
+Power Group      Power            Power               Power              Power   (   %    )  Attrs
+--------------------------------------------------------------------------------------------------
+io_pad             0.0000            0.0000            0.0000            0.0000  (   0.00%)
+memory             0.0000            0.0000            0.0000            0.0000  (   0.00%)
+black_box          0.0000            0.0000            0.0000            0.0000  (   0.00%)
+clock_network      1.8839            0.0000            0.0000            1.8839  (  85.01%)  i
+register       6.3295e-02        1.6745e-02        3.8957e+05        8.0438e-02  (   3.63%)
+sequential         0.0000            0.0000            0.0000            0.0000  (   0.00%)
+combinational  5.2804e-02            0.1985        4.1065e+05            0.2517  (  11.36%)
+--------------------------------------------------------------------------------------------------
+Total              2.0000 mW         0.2152 mW     8.0022e+05 pW         2.2161 mW
+1

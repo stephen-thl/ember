@@ -1,0 +1,30 @@
+ 
+****************************************
+check_design summary:
+Version:     V-2023.12-SP5-1
+Date:        Sun Dec 13 05:53:47 2026
+****************************************
+
+                   Name                                            Total
+--------------------------------------------------------------------------------
+Inputs/Outputs                                                     15
+    Shorted outputs (LINT-31)                                       7
+    Constant outputs (LINT-52)                                      8
+--------------------------------------------------------------------------------
+
+Warning: In design 'Transformation_Block_v6_Fold32_Overlap', output port 'trans_f_w_mem_addr_read[12]' is connected directly to output port 'trans_f_w_mem_addr_read[4]'. (LINT-31)
+Warning: In design 'Transformation_Block_v6_Fold32_Overlap', output port 'trans_f_w_mem_addr_read[12]' is connected directly to output port 'trans_f_w_mem_addr_read[5]'. (LINT-31)
+Warning: In design 'Transformation_Block_v6_Fold32_Overlap', output port 'trans_f_w_mem_addr_read[12]' is connected directly to output port 'trans_f_w_mem_addr_read[6]'. (LINT-31)
+Warning: In design 'Transformation_Block_v6_Fold32_Overlap', output port 'trans_f_w_mem_addr_read[12]' is connected directly to output port 'trans_f_w_mem_addr_read[7]'. (LINT-31)
+Warning: In design 'Transformation_Block_v6_Fold32_Overlap', output port 'trans_f_w_mem_addr_read[12]' is connected directly to output port 'trans_f_w_mem_addr_read[8]'. (LINT-31)
+Warning: In design 'Transformation_Block_v6_Fold32_Overlap', output port 'trans_f_w_mem_addr_read[12]' is connected directly to output port 'trans_f_w_mem_addr_read[10]'. (LINT-31)
+Warning: In design 'Transformation_Block_v6_Fold32_Overlap', output port 'trans_f_w_mem_addr_read[12]' is connected directly to output port 'trans_f_w_mem_addr_read[11]'. (LINT-31)
+Warning: In design 'Transformation_Block_v6_Fold32_Overlap', output port 'trans_f_w_mem_addr_read[12]' is connected directly to 'logic 0'. (LINT-52)
+Warning: In design 'Transformation_Block_v6_Fold32_Overlap', output port 'trans_f_w_mem_addr_read[11]' is connected directly to 'logic 0'. (LINT-52)
+Warning: In design 'Transformation_Block_v6_Fold32_Overlap', output port 'trans_f_w_mem_addr_read[10]' is connected directly to 'logic 0'. (LINT-52)
+Warning: In design 'Transformation_Block_v6_Fold32_Overlap', output port 'trans_f_w_mem_addr_read[8]' is connected directly to 'logic 0'. (LINT-52)
+Warning: In design 'Transformation_Block_v6_Fold32_Overlap', output port 'trans_f_w_mem_addr_read[7]' is connected directly to 'logic 0'. (LINT-52)
+Warning: In design 'Transformation_Block_v6_Fold32_Overlap', output port 'trans_f_w_mem_addr_read[6]' is connected directly to 'logic 0'. (LINT-52)
+Warning: In design 'Transformation_Block_v6_Fold32_Overlap', output port 'trans_f_w_mem_addr_read[5]' is connected directly to 'logic 0'. (LINT-52)
+Warning: In design 'Transformation_Block_v6_Fold32_Overlap', output port 'trans_f_w_mem_addr_read[4]' is connected directly to 'logic 0'. (LINT-52)
+1

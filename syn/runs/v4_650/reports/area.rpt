@@ -1,0 +1,74 @@
+ 
+****************************************
+Report : area
+Design : Transformation_Block_v4_Fold32_8
+Version: V-2023.12-SP5-1
+Date   : Sun Dec 13 05:51:34 2026
+****************************************
+
+Library(s) Used:
+
+    asap7sc7p5t_22b_AO_RVT_TT_170906 (File: /usr/local2/ASAP7/afs/asu.edu/class/e/e/e/eee525b/asap7libs/asap7libs_24/db/asap7sc7p5t_22b_AO_RVT_TT_170906.db)
+    asap7sc7p5t_22b_SIMPLE_RVT_TT_170906 (File: /usr/local2/ASAP7/afs/asu.edu/class/e/e/e/eee525b/asap7libs/asap7libs_24/db/asap7sc7p5t_22b_SIMPLE_RVT_TT_170906.db)
+    asap7sc7p5t_22b_INVBUF_RVT_TT_170906 (File: /usr/local2/ASAP7/afs/asu.edu/class/e/e/e/eee525b/asap7libs/asap7libs_24/db/asap7sc7p5t_22b_INVBUF_RVT_TT_170906.db)
+    asap7sc7p5t_22b_OA_RVT_TT_170906 (File: /usr/local2/ASAP7/afs/asu.edu/class/e/e/e/eee525b/asap7libs/asap7libs_24/db/asap7sc7p5t_22b_OA_RVT_TT_170906.db)
+    asap7sc7p5t_22b_SEQ_RVT_TT_170906 (File: /usr/local2/ASAP7/afs/asu.edu/class/e/e/e/eee525b/asap7libs/asap7libs_24/db/asap7sc7p5t_22b_SEQ_RVT_TT_170906.db)
+
+Number of ports:                          552
+Number of nets:                          9273
+Number of cells:                         7988
+Number of combinational cells:           6596
+Number of sequential cells:              1392
+Number of macros/black boxes:               0
+Number of buf/inv:                        856
+Number of references:                      19
+
+Combinational area:               8445.202382
+Buf/Inv area:                      698.440329
+Noncombinational area:            8442.869705
+Macro/Black Box area:                0.000000
+Net Interconnect area:      undefined  (No wire load specified)
+
+Total cell area:                 16888.072087
+Total area:                 undefined
+
+Hierarchical area distribution
+------------------------------
+
+                                  Global cell area           Local cell area
+                                  -------------------  ---------------------------- 
+Hierarchical cell                 Absolute    Percent  Combi-     Noncombi-  Black-
+                                  Total       Total    national   national   boxes   Design
+--------------------------------  ----------  -------  ---------  ---------  ------  ---------
+Transformation_Block_v4_Fold32_8  16888.0721    100.0  8445.2024  8442.8697  0.0000  Transformation_Block_v4_Fold32_8
+--------------------------------  ----------  -------  ---------  ---------  ------  ---------
+Total                                                  8445.2024  8442.8697  0.0000
+
+
+Area of detected synthetic parts
+--------------------------------
+  No DW parts to report!
+
+Estimated area of ungrouped synthetic parts
+-------------------------------------------
+                                       Estimated  Perc. of
+  Module               Implem.  Count       Area cell area
+  -------------------- -------  ----- ---------- ---------
+  DP_OP_560J1_122_4952     str      1   384.0951      2.3%
+  DP_OP_561J1_123_4952     str      1   384.0951      2.3%
+  DP_OP_562J1_124_4952     str      1   384.0951      2.3%
+  DP_OP_563J1_125_4952     str      1   384.0951      2.3%
+  DP_OP_564J1_126_4952     str      1   384.0951      2.3%
+  DP_OP_565J1_127_4952     str      1   384.0951      2.3%
+  DP_OP_566J1_128_4952     str      1   384.0951      2.3%
+  DP_OP_567J1_129_4952     str      1   384.0951      2.3%
+  DP_OP_568J1_130_742      str      1   277.8042      1.6%
+  DW01_inc             apparch      4     0.9611      0.0%
+  -------------------- -------  ----- ---------- ---------
+  DP_OP Subtotal:                   9  3350.5648     19.8%
+  Total:                           13  3351.5259     19.8%
+
+Subtotal of datapath(DP_OP) cell area:  3350.5648  19.8%  (estimated)
+Total synthetic cell area:              3351.5259  19.8%  (estimated)
+
+1
