@@ -1,0 +1,30 @@
+ 
+****************************************
+check_design summary:
+Version:     V-2023.12-SP5-1
+Date:        Mon Dec 21 23:14:10 2026
+****************************************
+
+                   Name                                            Total
+--------------------------------------------------------------------------------
+Inputs/Outputs                                                     15
+    Shorted outputs (LINT-31)                                       7
+    Constant outputs (LINT-52)                                      8
+--------------------------------------------------------------------------------
+
+Warning: In design 'Transformation_Block_v7_Fold32_Overlap', output port 'addr[12]' is connected directly to output port 'addr[4]'. (LINT-31)
+Warning: In design 'Transformation_Block_v7_Fold32_Overlap', output port 'addr[12]' is connected directly to output port 'addr[5]'. (LINT-31)
+Warning: In design 'Transformation_Block_v7_Fold32_Overlap', output port 'addr[12]' is connected directly to output port 'addr[6]'. (LINT-31)
+Warning: In design 'Transformation_Block_v7_Fold32_Overlap', output port 'addr[12]' is connected directly to output port 'addr[7]'. (LINT-31)
+Warning: In design 'Transformation_Block_v7_Fold32_Overlap', output port 'addr[12]' is connected directly to output port 'addr[8]'. (LINT-31)
+Warning: In design 'Transformation_Block_v7_Fold32_Overlap', output port 'addr[12]' is connected directly to output port 'addr[10]'. (LINT-31)
+Warning: In design 'Transformation_Block_v7_Fold32_Overlap', output port 'addr[12]' is connected directly to output port 'addr[11]'. (LINT-31)
+Warning: In design 'Transformation_Block_v7_Fold32_Overlap', output port 'addr[12]' is connected directly to 'logic 0'. (LINT-52)
+Warning: In design 'Transformation_Block_v7_Fold32_Overlap', output port 'addr[11]' is connected directly to 'logic 0'. (LINT-52)
+Warning: In design 'Transformation_Block_v7_Fold32_Overlap', output port 'addr[10]' is connected directly to 'logic 0'. (LINT-52)
+Warning: In design 'Transformation_Block_v7_Fold32_Overlap', output port 'addr[8]' is connected directly to 'logic 0'. (LINT-52)
+Warning: In design 'Transformation_Block_v7_Fold32_Overlap', output port 'addr[7]' is connected directly to 'logic 0'. (LINT-52)
+Warning: In design 'Transformation_Block_v7_Fold32_Overlap', output port 'addr[6]' is connected directly to 'logic 0'. (LINT-52)
+Warning: In design 'Transformation_Block_v7_Fold32_Overlap', output port 'addr[5]' is connected directly to 'logic 0'. (LINT-52)
+Warning: In design 'Transformation_Block_v7_Fold32_Overlap', output port 'addr[4]' is connected directly to 'logic 0'. (LINT-52)
+1

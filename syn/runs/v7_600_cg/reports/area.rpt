@@ -1,0 +1,98 @@
+ 
+****************************************
+Report : area
+Design : Transformation_Block_v7_Fold32_Overlap
+Version: V-2023.12-SP5-1
+Date   : Mon Dec 21 23:14:10 2026
+****************************************
+
+Library(s) Used:
+
+    asap7sc7p5t_22b_AO_RVT_TT_170906 (File: /usr/local2/ASAP7/afs/asu.edu/class/e/e/e/eee525b/asap7libs/asap7libs_24/db/asap7sc7p5t_22b_AO_RVT_TT_170906.db)
+    asap7sc7p5t_22b_SIMPLE_RVT_TT_170906 (File: /usr/local2/ASAP7/afs/asu.edu/class/e/e/e/eee525b/asap7libs/asap7libs_24/db/asap7sc7p5t_22b_SIMPLE_RVT_TT_170906.db)
+    asap7sc7p5t_22b_INVBUF_RVT_TT_170906 (File: /usr/local2/ASAP7/afs/asu.edu/class/e/e/e/eee525b/asap7libs/asap7libs_24/db/asap7sc7p5t_22b_INVBUF_RVT_TT_170906.db)
+    asap7sc7p5t_22b_OA_RVT_TT_170906 (File: /usr/local2/ASAP7/afs/asu.edu/class/e/e/e/eee525b/asap7libs/asap7libs_24/db/asap7sc7p5t_22b_OA_RVT_TT_170906.db)
+    asap7sc7p5t_22b_SEQ_RVT_TT_170906 (File: /usr/local2/ASAP7/afs/asu.edu/class/e/e/e/eee525b/asap7libs/asap7libs_24/db/asap7sc7p5t_22b_SEQ_RVT_TT_170906.db)
+
+Number of ports:                          656
+Number of nets:                          7064
+Number of cells:                         5706
+Number of combinational cells:           4296
+Number of sequential cells:              1384
+Number of macros/black boxes:               0
+Number of buf/inv:                        492
+Number of references:                      50
+
+Combinational area:               5456.419145
+Buf/Inv area:                      394.709765
+Noncombinational area:            8345.825225
+Macro/Black Box area:                0.000000
+Net Interconnect area:      undefined  (No wire load specified)
+
+Total cell area:                 13802.244369
+Total area:                 undefined
+
+Hierarchical area distribution
+------------------------------
+
+                                  Global cell area           Local cell area
+                                  -------------------  ---------------------------- 
+Hierarchical cell                 Absolute    Percent  Combi-     Noncombi-  Black-
+                                  Total       Total    national   national   boxes   Design
+--------------------------------  ----------  -------  ---------  ---------  ------  --------------------------------------------------------------
+Transformation_Block_v7_Fold32_Overlap
+                                  13802.2444    100.0  5456.4191  8236.6502  0.0000  Transformation_Block_v7_Fold32_Overlap
+clk_gate_addr_q_reg                   4.1990      0.0     0.0000     4.1990  0.0000  SNPS_CLOCK_GATE_HIGH_Transformation_Block_v7_Fold32_Overlap_0
+clk_gate_cnt_feature_reg              4.1990      0.0     0.0000     4.1990  0.0000  SNPS_CLOCK_GATE_HIGH_Transformation_Block_v7_Fold32_Overlap_23
+clk_gate_cnt_fold_reg                 4.1990      0.0     0.0000     4.1990  0.0000  SNPS_CLOCK_GATE_HIGH_Transformation_Block_v7_Fold32_Overlap_24
+clk_gate_feat_sr_reg_0_               4.1990      0.0     0.0000     4.1990  0.0000  SNPS_CLOCK_GATE_HIGH_Transformation_Block_v7_Fold32_Overlap_21
+clk_gate_feat_sr_reg_64_              4.1990      0.0     0.0000     4.1990  0.0000  SNPS_CLOCK_GATE_HIGH_Transformation_Block_v7_Fold32_Overlap_20
+clk_gate_fw_mem_reg_0__0_             4.1990      0.0     0.0000     4.1990  0.0000  SNPS_CLOCK_GATE_HIGH_Transformation_Block_v7_Fold32_Overlap_18
+clk_gate_fw_mem_reg_0__1_             4.1990      0.0     0.0000     4.1990  0.0000  SNPS_CLOCK_GATE_HIGH_Transformation_Block_v7_Fold32_Overlap_17
+clk_gate_fw_mem_reg_0__2_             4.1990      0.0     0.0000     4.1990  0.0000  SNPS_CLOCK_GATE_HIGH_Transformation_Block_v7_Fold32_Overlap_16
+clk_gate_fw_mem_reg_1__0_             4.1990      0.0     0.0000     4.1990  0.0000  SNPS_CLOCK_GATE_HIGH_Transformation_Block_v7_Fold32_Overlap_15
+clk_gate_fw_mem_reg_1__1_             4.1990      0.0     0.0000     4.1990  0.0000  SNPS_CLOCK_GATE_HIGH_Transformation_Block_v7_Fold32_Overlap_14
+clk_gate_fw_mem_reg_1__2_             4.1990      0.0     0.0000     4.1990  0.0000  SNPS_CLOCK_GATE_HIGH_Transformation_Block_v7_Fold32_Overlap_13
+clk_gate_fw_mem_reg_2__0_             4.1990      0.0     0.0000     4.1990  0.0000  SNPS_CLOCK_GATE_HIGH_Transformation_Block_v7_Fold32_Overlap_12
+clk_gate_fw_mem_reg_2__1_             4.1990      0.0     0.0000     4.1990  0.0000  SNPS_CLOCK_GATE_HIGH_Transformation_Block_v7_Fold32_Overlap_11
+clk_gate_fw_mem_reg_2__2_             4.1990      0.0     0.0000     4.1990  0.0000  SNPS_CLOCK_GATE_HIGH_Transformation_Block_v7_Fold32_Overlap_10
+clk_gate_fw_mem_reg_3__0_             4.1990      0.0     0.0000     4.1990  0.0000  SNPS_CLOCK_GATE_HIGH_Transformation_Block_v7_Fold32_Overlap_9
+clk_gate_fw_mem_reg_3__1_             4.1990      0.0     0.0000     4.1990  0.0000  SNPS_CLOCK_GATE_HIGH_Transformation_Block_v7_Fold32_Overlap_8
+clk_gate_fw_mem_reg_3__2_             4.1990      0.0     0.0000     4.1990  0.0000  SNPS_CLOCK_GATE_HIGH_Transformation_Block_v7_Fold32_Overlap_7
+clk_gate_fw_mem_reg_4__0_             4.1990      0.0     0.0000     4.1990  0.0000  SNPS_CLOCK_GATE_HIGH_Transformation_Block_v7_Fold32_Overlap_6
+clk_gate_fw_mem_reg_4__1_             4.1990      0.0     0.0000     4.1990  0.0000  SNPS_CLOCK_GATE_HIGH_Transformation_Block_v7_Fold32_Overlap_5
+clk_gate_fw_mem_reg_4__2_             4.1990      0.0     0.0000     4.1990  0.0000  SNPS_CLOCK_GATE_HIGH_Transformation_Block_v7_Fold32_Overlap_4
+clk_gate_fw_mem_reg_5__0_             4.1990      0.0     0.0000     4.1990  0.0000  SNPS_CLOCK_GATE_HIGH_Transformation_Block_v7_Fold32_Overlap_3
+clk_gate_fw_mem_reg_5__1_             4.1990      0.0     0.0000     4.1990  0.0000  SNPS_CLOCK_GATE_HIGH_Transformation_Block_v7_Fold32_Overlap_2
+clk_gate_fw_mem_reg_5__2_             4.1990      0.0     0.0000     4.1990  0.0000  SNPS_CLOCK_GATE_HIGH_Transformation_Block_v7_Fold32_Overlap_1
+clk_gate_op_reg                       4.1990      0.0     0.0000     4.1990  0.0000  SNPS_CLOCK_GATE_HIGH_Transformation_Block_v7_Fold32_Overlap_25
+clk_gate_s1_acc_reg                   4.1990      0.0     0.0000     4.1990  0.0000  SNPS_CLOCK_GATE_HIGH_Transformation_Block_v7_Fold32_Overlap_19
+clk_gate_weig_sr_reg_0_               4.1990      0.0     0.0000     4.1990  0.0000  SNPS_CLOCK_GATE_HIGH_Transformation_Block_v7_Fold32_Overlap_22
+--------------------------------  ----------  -------  ---------  ---------  ------  --------------------------------------------------------------
+Total                                                  5456.4191  8345.8252  0.0000
+
+
+Area of detected synthetic parts
+--------------------------------
+  No DW parts to report!
+
+Estimated area of ungrouped synthetic parts
+-------------------------------------------
+                                       Estimated  Perc. of
+  Module               Implem.  Count       Area cell area
+  -------------------- -------  ----- ---------- ---------
+  DP_OP_562J1_128_8550     str      1    10.1906      0.1%
+  DP_OP_564J1_122_2112     str      1   819.3729      5.9%
+  DP_OP_565J1_123_2112     str      1   819.3729      5.9%
+  DP_OP_566J1_124_2112     str      1   819.3729      5.9%
+  DP_OP_567J1_125_2112     str      1   819.3729      5.9%
+  DP_OP_568J1_126_278      str      1   213.1361      1.5%
+  DW01_inc             apparch      3     0.9425      0.0%
+  -------------------- -------  ----- ---------- ---------
+  DP_OP Subtotal:                   6  3500.8182     25.4%
+  Total:                            9  3501.7606     25.4%
+
+Subtotal of datapath(DP_OP) cell area:  3500.8182  25.4%  (estimated)
+Total synthetic cell area:              3501.7606  25.4%  (estimated)
+
+1

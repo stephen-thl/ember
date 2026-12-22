@@ -1,0 +1,47 @@
+ 
+****************************************
+Report : clock_gating
+Design : Transformation_Block_v8_ParallelStream
+Version: V-2023.12-SP5-1
+Date   : Sun Dec 20 07:43:50 2026
+****************************************
+
+Information: Identification of clock-gating cells has not been performed. Pre-existing clock-gating cells will not be reported. (PWR-947)
+
+
+                             Clock Gating Summary
+          ------------------------------------------------------------
+          |    Number of Clock gating elements    |       20         |
+          |                                       |                  |
+          |    Number of Gated registers          |   791 (99.75%)   |
+          |                                       |                  |
+          |    Number of Ungated registers        |     2 (0.25%)    |
+          |                                       |                  |
+          |    Total number of registers          |      793         |
+          ------------------------------------------------------------
+
+
+
+                             Clock Gating Report by Origin
+          +-------------------------------------------------+------------------+
+          |                                                 |    Actual (%)    |
+          |                                                 |    Count         |
+          +-------------------------------------------------+------------------+
+          |  Number of tool-inserted clock gating elements  |    20 (100.00%)  |
+          |                                                 |                  |
+          |  Number of pre-existing clock gating elements   |     0 (0.00%)    |
+          |                                                 |                  |
+          |  Number of gated registers                      |   791 (99.75%)   |
+          |                                                 |                  |
+          |  Number of tool-inserted gated registers        |   791 (99.75%)   |
+          |                                                 |                  |
+          |  Number of pre-existing gated registers         |     0 (0.00%)    |
+          |                                                 |                  |
+          |  Number of ungated registers                    |     2 (0.25%)    |
+          |                                                 |                  |
+          |  Number of registers                            |      793         |
+          +-------------------------------------------------+------------------+
+
+
+
+1

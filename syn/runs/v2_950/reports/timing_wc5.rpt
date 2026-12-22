@@ -1,0 +1,306 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -nworst 5
+        -max_paths 5
+Design : Transformation_Block_v2_FoldMux
+Version: V-2023.12-SP5-1
+Date   : Sun Dec 20 06:25:06 2026
+****************************************
+
+Operating Conditions: PVT_0P7V_25C   Library: asap7sc7p5t_22b_AO_RVT_TT_170906
+Wire Load Model Mode: segmented
+
+  Startpoint: cnt_fold_reg_1_
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: s1_tree_reg_0__9_
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  cnt_fold_reg_1_/CLK (ASYNC_DFFHx1_ASAP7_75t_R)          0.00       0.00 r
+  cnt_fold_reg_1_/QN (ASYNC_DFFHx1_ASAP7_75t_R)          59.15      59.15 f
+  U4019/Y (INVxp33_ASAP7_75t_R)                          44.48     103.63 r
+  U4024/Y (INVxp33_ASAP7_75t_R)                          77.85     181.48 f
+  U5979/Y (NAND2xp5_ASAP7_75t_R)                         62.13     243.61 r
+  U4991/Y (HB1xp67_ASAP7_75t_R)                          35.07     278.68 r
+  U7011/Y (NOR2xp33_ASAP7_75t_R)                         43.52     322.20 f
+  U4072/Y (INVxp67_ASAP7_75t_R)                          45.47     367.67 r
+  U4721/Y (HB1xp67_ASAP7_75t_R)                          42.56     410.23 r
+  U7167/Y (NOR2xp33_ASAP7_75t_R)                         17.03     427.26 f
+  U7168/Y (NOR3xp33_ASAP7_75t_R)                         12.79     440.06 r
+  U4430/Y (OAI21xp33_ASAP7_75t_R)                        18.45     458.51 f
+  U7173/Y (OAI222xp33_ASAP7_75t_R)                       19.26     477.76 r
+  U4304/Y (OAI21xp33_ASAP7_75t_R)                        14.98     492.74 f
+  U7174/Y (NOR3xp33_ASAP7_75t_R)                         28.45     521.19 r
+  U8564/Y (NOR2xp33_ASAP7_75t_R)                         26.54     547.73 f
+  DP_OP_1480J1_122_8474_U52/CON (FAx1_ASAP7_75t_R)       28.23     575.96 r
+  DP_OP_1480J1_122_8474_U52/SN (FAx1_ASAP7_75t_R)        18.47     594.42 f
+  DP_OP_1480J1_122_8474_U49/SN (FAx1_ASAP7_75t_R)        44.14     638.56 f
+  DP_OP_1480J1_122_8474_U48/CON (FAx1_ASAP7_75t_R)       24.98     663.55 r
+  DP_OP_1480J1_122_8474_U39/SN (FAx1_ASAP7_75t_R)        45.16     708.70 f
+  DP_OP_1480J1_122_8474_U38/CON (FAx1_ASAP7_75t_R)       25.38     734.08 r
+  DP_OP_1480J1_122_8474_U31/SN (FAx1_ASAP7_75t_R)        52.19     786.27 f
+  DP_OP_1480J1_122_8474_U10/CON (FAx1_ASAP7_75t_R)       19.77     806.03 r
+  U4118/Y (INVxp67_ASAP7_75t_R)                          13.11     819.14 f
+  DP_OP_1480J1_122_8474_U7/CON (FAx1_ASAP7_75t_R)        13.42     832.56 r
+  U4014/Y (INVxp33_ASAP7_75t_R)                          18.44     851.00 f
+  DP_OP_1480J1_122_8474_U4/CON (FAx1_ASAP7_75t_R)        23.14     874.14 r
+  DP_OP_1480J1_122_8474_U1/SN (FAx1_ASAP7_75t_R)         29.05     903.19 f
+  U4095/Y (NAND2xp33_ASAP7_75t_R)                        11.13     914.33 r
+  U4087/Y (OAI21xp33_ASAP7_75t_R)                        12.19     926.52 f
+  s1_tree_reg_0__9_/D (ASYNC_DFFHx1_ASAP7_75t_R)          0.00     926.52 f
+  data arrival time                                                926.52
+
+  clock clk (rise edge)                                 950.00     950.00
+  clock network delay (ideal)                             0.00     950.00
+  clock uncertainty                                      -0.01     949.99
+  s1_tree_reg_0__9_/CLK (ASYNC_DFFHx1_ASAP7_75t_R)        0.00     949.99 r
+  library setup time                                    -13.19     936.80
+  data required time                                               936.80
+  --------------------------------------------------------------------------
+  data required time                                               936.80
+  data arrival time                                               -926.52
+  --------------------------------------------------------------------------
+  slack (MET)                                                       10.28
+
+
+  Startpoint: cnt_fold_reg_1_
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: s1_tree_reg_0__9_
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  cnt_fold_reg_1_/CLK (ASYNC_DFFHx1_ASAP7_75t_R)          0.00       0.00 r
+  cnt_fold_reg_1_/QN (ASYNC_DFFHx1_ASAP7_75t_R)          59.15      59.15 f
+  U4019/Y (INVxp33_ASAP7_75t_R)                          44.48     103.63 r
+  U4024/Y (INVxp33_ASAP7_75t_R)                          77.85     181.48 f
+  U5979/Y (NAND2xp5_ASAP7_75t_R)                         62.13     243.61 r
+  U4991/Y (HB1xp67_ASAP7_75t_R)                          35.07     278.68 r
+  U7011/Y (NOR2xp33_ASAP7_75t_R)                         43.52     322.20 f
+  U4072/Y (INVxp67_ASAP7_75t_R)                          45.47     367.67 r
+  U4721/Y (HB1xp67_ASAP7_75t_R)                          42.56     410.23 r
+  U7167/Y (NOR2xp33_ASAP7_75t_R)                         17.03     427.26 f
+  U7168/Y (NOR3xp33_ASAP7_75t_R)                         12.79     440.06 r
+  U4430/Y (OAI21xp33_ASAP7_75t_R)                        18.45     458.51 f
+  U7173/Y (OAI222xp33_ASAP7_75t_R)                       19.26     477.76 r
+  U4304/Y (OAI21xp33_ASAP7_75t_R)                        14.98     492.74 f
+  U7174/Y (NOR3xp33_ASAP7_75t_R)                         28.45     521.19 r
+  U8564/Y (NOR2xp33_ASAP7_75t_R)                         26.54     547.73 f
+  DP_OP_1480J1_122_8474_U52/CON (FAx1_ASAP7_75t_R)       28.23     575.96 r
+  DP_OP_1480J1_122_8474_U52/SN (FAx1_ASAP7_75t_R)        18.47     594.42 f
+  DP_OP_1480J1_122_8474_U49/SN (FAx1_ASAP7_75t_R)        44.14     638.56 f
+  DP_OP_1480J1_122_8474_U48/CON (FAx1_ASAP7_75t_R)       24.98     663.55 r
+  DP_OP_1480J1_122_8474_U39/SN (FAx1_ASAP7_75t_R)        45.16     708.70 f
+  DP_OP_1480J1_122_8474_U38/CON (FAx1_ASAP7_75t_R)       25.38     734.08 r
+  DP_OP_1480J1_122_8474_U31/SN (FAx1_ASAP7_75t_R)        52.19     786.27 f
+  DP_OP_1480J1_122_8474_U10/CON (FAx1_ASAP7_75t_R)       19.44     805.71 r
+  U4118/Y (INVxp67_ASAP7_75t_R)                          13.11     818.82 f
+  DP_OP_1480J1_122_8474_U7/CON (FAx1_ASAP7_75t_R)        13.42     832.24 r
+  U4014/Y (INVxp33_ASAP7_75t_R)                          18.44     850.68 f
+  DP_OP_1480J1_122_8474_U4/CON (FAx1_ASAP7_75t_R)        23.14     873.82 r
+  DP_OP_1480J1_122_8474_U1/SN (FAx1_ASAP7_75t_R)         29.05     902.87 f
+  U4095/Y (NAND2xp33_ASAP7_75t_R)                        11.13     914.00 r
+  U4087/Y (OAI21xp33_ASAP7_75t_R)                        12.19     926.19 f
+  s1_tree_reg_0__9_/D (ASYNC_DFFHx1_ASAP7_75t_R)          0.00     926.19 f
+  data arrival time                                                926.19
+
+  clock clk (rise edge)                                 950.00     950.00
+  clock network delay (ideal)                             0.00     950.00
+  clock uncertainty                                      -0.01     949.99
+  s1_tree_reg_0__9_/CLK (ASYNC_DFFHx1_ASAP7_75t_R)        0.00     949.99 r
+  library setup time                                    -13.19     936.80
+  data required time                                               936.80
+  --------------------------------------------------------------------------
+  data required time                                               936.80
+  data arrival time                                               -926.19
+  --------------------------------------------------------------------------
+  slack (MET)                                                       10.60
+
+
+  Startpoint: cnt_fold_reg_1_
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: s1_tree_reg_0__9_
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  cnt_fold_reg_1_/CLK (ASYNC_DFFHx1_ASAP7_75t_R)          0.00       0.00 r
+  cnt_fold_reg_1_/QN (ASYNC_DFFHx1_ASAP7_75t_R)          59.15      59.15 f
+  U4019/Y (INVxp33_ASAP7_75t_R)                          44.48     103.63 r
+  U4024/Y (INVxp33_ASAP7_75t_R)                          77.85     181.48 f
+  U5979/Y (NAND2xp5_ASAP7_75t_R)                         62.13     243.61 r
+  U4991/Y (HB1xp67_ASAP7_75t_R)                          35.07     278.68 r
+  U7011/Y (NOR2xp33_ASAP7_75t_R)                         43.52     322.20 f
+  U4072/Y (INVxp67_ASAP7_75t_R)                          45.47     367.67 r
+  U4721/Y (HB1xp67_ASAP7_75t_R)                          42.56     410.23 r
+  U7167/Y (NOR2xp33_ASAP7_75t_R)                         17.03     427.26 f
+  U7168/Y (NOR3xp33_ASAP7_75t_R)                         12.79     440.06 r
+  U4430/Y (OAI21xp33_ASAP7_75t_R)                        18.45     458.51 f
+  U7173/Y (OAI222xp33_ASAP7_75t_R)                       18.67     477.18 r
+  U4304/Y (OAI21xp33_ASAP7_75t_R)                        14.98     492.16 f
+  U7174/Y (NOR3xp33_ASAP7_75t_R)                         28.45     520.61 r
+  U8564/Y (NOR2xp33_ASAP7_75t_R)                         26.54     547.14 f
+  DP_OP_1480J1_122_8474_U52/CON (FAx1_ASAP7_75t_R)       28.23     575.37 r
+  DP_OP_1480J1_122_8474_U52/SN (FAx1_ASAP7_75t_R)        18.47     593.84 f
+  DP_OP_1480J1_122_8474_U49/SN (FAx1_ASAP7_75t_R)        44.14     637.98 f
+  DP_OP_1480J1_122_8474_U48/CON (FAx1_ASAP7_75t_R)       24.98     662.96 r
+  DP_OP_1480J1_122_8474_U39/SN (FAx1_ASAP7_75t_R)        45.16     708.12 f
+  DP_OP_1480J1_122_8474_U38/CON (FAx1_ASAP7_75t_R)       25.38     733.50 r
+  DP_OP_1480J1_122_8474_U31/SN (FAx1_ASAP7_75t_R)        52.19     785.68 f
+  DP_OP_1480J1_122_8474_U10/CON (FAx1_ASAP7_75t_R)       19.77     805.45 r
+  U4118/Y (INVxp67_ASAP7_75t_R)                          13.11     818.56 f
+  DP_OP_1480J1_122_8474_U7/CON (FAx1_ASAP7_75t_R)        13.42     831.98 r
+  U4014/Y (INVxp33_ASAP7_75t_R)                          18.44     850.42 f
+  DP_OP_1480J1_122_8474_U4/CON (FAx1_ASAP7_75t_R)        23.14     873.56 r
+  DP_OP_1480J1_122_8474_U1/SN (FAx1_ASAP7_75t_R)         29.05     902.61 f
+  U4095/Y (NAND2xp33_ASAP7_75t_R)                        11.13     913.74 r
+  U4087/Y (OAI21xp33_ASAP7_75t_R)                        12.19     925.93 f
+  s1_tree_reg_0__9_/D (ASYNC_DFFHx1_ASAP7_75t_R)          0.00     925.93 f
+  data arrival time                                                925.93
+
+  clock clk (rise edge)                                 950.00     950.00
+  clock network delay (ideal)                             0.00     950.00
+  clock uncertainty                                      -0.01     949.99
+  s1_tree_reg_0__9_/CLK (ASYNC_DFFHx1_ASAP7_75t_R)        0.00     949.99 r
+  library setup time                                    -13.19     936.80
+  data required time                                               936.80
+  --------------------------------------------------------------------------
+  data required time                                               936.80
+  data arrival time                                               -925.93
+  --------------------------------------------------------------------------
+  slack (MET)                                                       10.86
+
+
+  Startpoint: cnt_fold_reg_1_
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: s1_tree_reg_0__9_
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  cnt_fold_reg_1_/CLK (ASYNC_DFFHx1_ASAP7_75t_R)          0.00       0.00 r
+  cnt_fold_reg_1_/QN (ASYNC_DFFHx1_ASAP7_75t_R)          59.15      59.15 f
+  U4019/Y (INVxp33_ASAP7_75t_R)                          44.48     103.63 r
+  U4024/Y (INVxp33_ASAP7_75t_R)                          77.85     181.48 f
+  U5979/Y (NAND2xp5_ASAP7_75t_R)                         62.13     243.61 r
+  U4991/Y (HB1xp67_ASAP7_75t_R)                          35.07     278.68 r
+  U7011/Y (NOR2xp33_ASAP7_75t_R)                         43.52     322.20 f
+  U4072/Y (INVxp67_ASAP7_75t_R)                          45.47     367.67 r
+  U4721/Y (HB1xp67_ASAP7_75t_R)                          42.56     410.23 r
+  U7167/Y (NOR2xp33_ASAP7_75t_R)                         17.03     427.26 f
+  U7168/Y (NOR3xp33_ASAP7_75t_R)                         12.79     440.06 r
+  U4430/Y (OAI21xp33_ASAP7_75t_R)                        18.45     458.51 f
+  U7173/Y (OAI222xp33_ASAP7_75t_R)                       18.42     476.92 r
+  U4304/Y (OAI21xp33_ASAP7_75t_R)                        14.98     491.90 f
+  U7174/Y (NOR3xp33_ASAP7_75t_R)                         28.45     520.35 r
+  U8564/Y (NOR2xp33_ASAP7_75t_R)                         26.54     546.89 f
+  DP_OP_1480J1_122_8474_U52/CON (FAx1_ASAP7_75t_R)       28.23     575.12 r
+  DP_OP_1480J1_122_8474_U52/SN (FAx1_ASAP7_75t_R)        18.47     593.58 f
+  DP_OP_1480J1_122_8474_U49/SN (FAx1_ASAP7_75t_R)        44.14     637.72 f
+  DP_OP_1480J1_122_8474_U48/CON (FAx1_ASAP7_75t_R)       24.98     662.71 r
+  DP_OP_1480J1_122_8474_U39/SN (FAx1_ASAP7_75t_R)        45.16     707.86 f
+  DP_OP_1480J1_122_8474_U38/CON (FAx1_ASAP7_75t_R)       25.38     733.24 r
+  DP_OP_1480J1_122_8474_U31/SN (FAx1_ASAP7_75t_R)        52.19     785.43 f
+  DP_OP_1480J1_122_8474_U10/CON (FAx1_ASAP7_75t_R)       19.77     805.19 r
+  U4118/Y (INVxp67_ASAP7_75t_R)                          13.11     818.30 f
+  DP_OP_1480J1_122_8474_U7/CON (FAx1_ASAP7_75t_R)        13.42     831.72 r
+  U4014/Y (INVxp33_ASAP7_75t_R)                          18.44     850.16 f
+  DP_OP_1480J1_122_8474_U4/CON (FAx1_ASAP7_75t_R)        23.14     873.30 r
+  DP_OP_1480J1_122_8474_U1/SN (FAx1_ASAP7_75t_R)         29.05     902.35 f
+  U4095/Y (NAND2xp33_ASAP7_75t_R)                        11.13     913.49 r
+  U4087/Y (OAI21xp33_ASAP7_75t_R)                        12.19     925.68 f
+  s1_tree_reg_0__9_/D (ASYNC_DFFHx1_ASAP7_75t_R)          0.00     925.68 f
+  data arrival time                                                925.68
+
+  clock clk (rise edge)                                 950.00     950.00
+  clock network delay (ideal)                             0.00     950.00
+  clock uncertainty                                      -0.01     949.99
+  s1_tree_reg_0__9_/CLK (ASYNC_DFFHx1_ASAP7_75t_R)        0.00     949.99 r
+  library setup time                                    -13.19     936.80
+  data required time                                               936.80
+  --------------------------------------------------------------------------
+  data required time                                               936.80
+  data arrival time                                               -925.68
+  --------------------------------------------------------------------------
+  slack (MET)                                                       11.12
+
+
+  Startpoint: cnt_fold_reg_1_
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: s1_tree_reg_0__9_
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Point                                                   Incr       Path
+  --------------------------------------------------------------------------
+  clock clk (rise edge)                                   0.00       0.00
+  clock network delay (ideal)                             0.00       0.00
+  cnt_fold_reg_1_/CLK (ASYNC_DFFHx1_ASAP7_75t_R)          0.00       0.00 r
+  cnt_fold_reg_1_/QN (ASYNC_DFFHx1_ASAP7_75t_R)          59.15      59.15 f
+  U4019/Y (INVxp33_ASAP7_75t_R)                          44.48     103.63 r
+  U4024/Y (INVxp33_ASAP7_75t_R)                          77.85     181.48 f
+  U5979/Y (NAND2xp5_ASAP7_75t_R)                         62.13     243.61 r
+  U4991/Y (HB1xp67_ASAP7_75t_R)                          35.07     278.68 r
+  U7011/Y (NOR2xp33_ASAP7_75t_R)                         43.52     322.20 f
+  U4072/Y (INVxp67_ASAP7_75t_R)                          45.47     367.67 r
+  U4721/Y (HB1xp67_ASAP7_75t_R)                          42.56     410.23 r
+  U7167/Y (NOR2xp33_ASAP7_75t_R)                         17.03     427.26 f
+  U7168/Y (NOR3xp33_ASAP7_75t_R)                         12.79     440.06 r
+  U4430/Y (OAI21xp33_ASAP7_75t_R)                        18.45     458.51 f
+  U7173/Y (OAI222xp33_ASAP7_75t_R)                       18.67     477.18 r
+  U4304/Y (OAI21xp33_ASAP7_75t_R)                        14.98     492.16 f
+  U7174/Y (NOR3xp33_ASAP7_75t_R)                         28.45     520.61 r
+  U8564/Y (NOR2xp33_ASAP7_75t_R)                         26.54     547.14 f
+  DP_OP_1480J1_122_8474_U52/CON (FAx1_ASAP7_75t_R)       28.23     575.37 r
+  DP_OP_1480J1_122_8474_U52/SN (FAx1_ASAP7_75t_R)        18.47     593.84 f
+  DP_OP_1480J1_122_8474_U49/SN (FAx1_ASAP7_75t_R)        44.14     637.98 f
+  DP_OP_1480J1_122_8474_U48/CON (FAx1_ASAP7_75t_R)       24.98     662.96 r
+  DP_OP_1480J1_122_8474_U39/SN (FAx1_ASAP7_75t_R)        45.16     708.12 f
+  DP_OP_1480J1_122_8474_U38/CON (FAx1_ASAP7_75t_R)       25.38     733.50 r
+  DP_OP_1480J1_122_8474_U31/SN (FAx1_ASAP7_75t_R)        52.19     785.68 f
+  DP_OP_1480J1_122_8474_U10/CON (FAx1_ASAP7_75t_R)       19.44     805.13 r
+  U4118/Y (INVxp67_ASAP7_75t_R)                          13.11     818.23 f
+  DP_OP_1480J1_122_8474_U7/CON (FAx1_ASAP7_75t_R)        13.42     831.65 r
+  U4014/Y (INVxp33_ASAP7_75t_R)                          18.44     850.10 f
+  DP_OP_1480J1_122_8474_U4/CON (FAx1_ASAP7_75t_R)        23.14     873.24 r
+  DP_OP_1480J1_122_8474_U1/SN (FAx1_ASAP7_75t_R)         29.05     902.29 f
+  U4095/Y (NAND2xp33_ASAP7_75t_R)                        11.13     913.42 r
+  U4087/Y (OAI21xp33_ASAP7_75t_R)                        12.19     925.61 f
+  s1_tree_reg_0__9_/D (ASYNC_DFFHx1_ASAP7_75t_R)          0.00     925.61 f
+  data arrival time                                                925.61
+
+  clock clk (rise edge)                                 950.00     950.00
+  clock network delay (ideal)                             0.00     950.00
+  clock uncertainty                                      -0.01     949.99
+  s1_tree_reg_0__9_/CLK (ASYNC_DFFHx1_ASAP7_75t_R)        0.00     949.99 r
+  library setup time                                    -13.19     936.80
+  data required time                                               936.80
+  --------------------------------------------------------------------------
+  data required time                                               936.80
+  data arrival time                                               -925.61
+  --------------------------------------------------------------------------
+  slack (MET)                                                       11.19
+
+
+1

@@ -1,0 +1,32 @@
+ 
+****************************************
+check_design summary:
+Version:     V-2023.12-SP5-1
+Date:        Sun Dec 20 06:33:43 2026
+****************************************
+
+                   Name                                            Total
+--------------------------------------------------------------------------------
+Inputs/Outputs                                                     17
+    Shorted outputs (LINT-31)                                       8
+    Constant outputs (LINT-52)                                      9
+--------------------------------------------------------------------------------
+
+Warning: In design 'Transformation_Block_v6_Fold32_4', output port 'addr[12]' is connected directly to output port 'addr[3]'. (LINT-31)
+Warning: In design 'Transformation_Block_v6_Fold32_4', output port 'addr[12]' is connected directly to output port 'addr[4]'. (LINT-31)
+Warning: In design 'Transformation_Block_v6_Fold32_4', output port 'addr[12]' is connected directly to output port 'addr[5]'. (LINT-31)
+Warning: In design 'Transformation_Block_v6_Fold32_4', output port 'addr[12]' is connected directly to output port 'addr[6]'. (LINT-31)
+Warning: In design 'Transformation_Block_v6_Fold32_4', output port 'addr[12]' is connected directly to output port 'addr[7]'. (LINT-31)
+Warning: In design 'Transformation_Block_v6_Fold32_4', output port 'addr[12]' is connected directly to output port 'addr[8]'. (LINT-31)
+Warning: In design 'Transformation_Block_v6_Fold32_4', output port 'addr[12]' is connected directly to output port 'addr[10]'. (LINT-31)
+Warning: In design 'Transformation_Block_v6_Fold32_4', output port 'addr[12]' is connected directly to output port 'addr[11]'. (LINT-31)
+Warning: In design 'Transformation_Block_v6_Fold32_4', output port 'addr[12]' is connected directly to 'logic 0'. (LINT-52)
+Warning: In design 'Transformation_Block_v6_Fold32_4', output port 'addr[11]' is connected directly to 'logic 0'. (LINT-52)
+Warning: In design 'Transformation_Block_v6_Fold32_4', output port 'addr[10]' is connected directly to 'logic 0'. (LINT-52)
+Warning: In design 'Transformation_Block_v6_Fold32_4', output port 'addr[8]' is connected directly to 'logic 0'. (LINT-52)
+Warning: In design 'Transformation_Block_v6_Fold32_4', output port 'addr[7]' is connected directly to 'logic 0'. (LINT-52)
+Warning: In design 'Transformation_Block_v6_Fold32_4', output port 'addr[6]' is connected directly to 'logic 0'. (LINT-52)
+Warning: In design 'Transformation_Block_v6_Fold32_4', output port 'addr[5]' is connected directly to 'logic 0'. (LINT-52)
+Warning: In design 'Transformation_Block_v6_Fold32_4', output port 'addr[4]' is connected directly to 'logic 0'. (LINT-52)
+Warning: In design 'Transformation_Block_v6_Fold32_4', output port 'addr[3]' is connected directly to 'logic 0'. (LINT-52)
+1

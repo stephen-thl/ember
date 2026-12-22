@@ -1,0 +1,47 @@
+# macOS
+.DS_Store
+
+# ---- simulation outputs (sim/vcs, sim/verilator) ----------------------------
+# logs and waveforms
+*.log
+*.vcd
+*.fsdb
+*.vpd
+
+# Verilator
+obj_dir/
+
+# VCS + Verdi
+simv
+simv*
+*.daidir/
+csrc/
+DVEfiles/
+verdiLog/
+ucli.key
+vc_hdrs.h
+tr_db.log
+novas.conf
+novas.rc
+novas_dump.log
+verdi_config_file
+
+# regression outputs
+regress/
+
+# VCS build directories (sim/vcs/build/v<N>/)
+sim/vcs/build/
+
+# ---- synthesis outputs (syn/runs/v<N>_<CLK>/) --------------------------------
+# Keep only the small reports; netlists, SDF, DDC, logs and the full
+# timing / design reports are large and can be regenerated with make syn.
+syn/runs/*/*
+!syn/runs/*/reports/
+syn/runs/*/reports/*
+!syn/runs/*/reports/timing_wc5.rpt
+!syn/runs/*/reports/area.rpt
+!syn/runs/*/reports/power.rpt
+!syn/runs/*/reports/power_hier.rpt
+!syn/runs/*/reports/check.rpt
+!syn/runs/*/reports/violators.rpt
+!syn/runs/*/reports/clock_gating.rpt
